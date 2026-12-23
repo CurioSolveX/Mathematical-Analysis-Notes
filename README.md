@@ -1,1 +1,1 @@
-# 为了工程建模的我的数学基础补充笔记
+# Building My Mathematical Foundations for Engineering Modeling: A Personal Notebook
